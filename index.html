@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتب الشركة — أقسام سند</title>
+<meta name="description" content="مكتب الشركة: ستة أقسام، كل قسم شغله وتقريره وأمر جاهز يتبعت لسند.">
+<meta name="theme-color" content="#0e0f13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d9a94a'/%3E%3Crect x='8' y='12' width='16' height='9' rx='2' fill='%23181206'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0e0f13;--panel:#15171d;--line:#242833;--ink:#f2f3f7;--muted:#9aa0ad;--gold:#d9a94a;--gold-soft:#f0cd8a}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  header{padding:26px 0 0}
+  .brand{display:flex;align-items:center;gap:12px}
+  .mark{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#2a2113,#15171d);border:1px solid #3a2f1c;color:var(--gold);font-weight:900;font-size:20px}
+  .brand b{font-size:18px;display:block}
+  .brand span{display:block;font-size:12.5px;color:var(--muted)}
+  .hero{padding:40px 0 24px}
+  .hero h1{margin:0 0 10px;font-size:clamp(26px,5vw,40px);font-weight:900;line-height:1.3}
+  .hero p{margin:0;color:#c3c8d2;max-width:640px}
+  .tag{display:inline-block;font-size:12px;color:var(--gold);border:1px solid #3a2f1c;border-radius:999px;padding:3px 11px;margin-bottom:12px}
+  .room{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));padding:14px 0 30px}
+  .desk{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+  .desk:before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:linear-gradient(90deg,var(--gold),transparent)}
+  .desk h2{margin:0;font-size:18px;font-weight:900}
+  .desk .role{color:var(--muted);font-size:13.5px}
+  .now{background:#101219;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13.5px;color:#c8cedb}
+  .now b{display:block;color:var(--gold-soft);font-size:12px;margin-bottom:3px;font-weight:700}
+  .cmd{display:flex;gap:8px;margin-top:auto}
+  .cmd code{flex:1;background:#0b0d12;border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-family:inherit;font-size:12.5px;color:#b9c0cd;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .btn{background:var(--gold);color:#181206;border:0;border-radius:10px;padding:9px 14px;font-family:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+  .btn:hover{filter:brightness(1.06)}
+  .note{background:linear-gradient(160deg,#1a1710,#12141a);border:1px solid #33291a;border-radius:16px;padding:18px 20px;color:#c3c8d2;font-size:13.5px;margin:6px 0 30px}
+  footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:13px}
+  .toast{position:fixed;inset-inline:0;bottom:24px;margin:auto;width:max-content;max-width:90vw;background:#1b1f28;border:1px solid #3a2f1c;color:var(--gold-soft);padding:11px 18px;border-radius:999px;font-size:13.5px;opacity:0;transform:translateY(10px);transition:.2s;pointer-events:none}
+  .toast.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="mark">س</div>
+      <div><b>مكتب الشركة</b><span>ستة أقسام · مدير واحد: سند</span></div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <span class="tag">نسخة ثابتة من صفحة المكتب</span>
+    <h1>كل قسم في مكتبه</h1>
+    <p>كل قسم مسؤول عن شغله، وبيقدّم تقريره، وفيه زرار أمر جاهز تبعته لسند في الشات على طول.</p>
+  </section>
+
+  <div class="note">
+    دي نسخة ثابتة (Static) من صفحة المكتب بعد ما الاستضافة القديمة وقعت. زرار «ابعت أمر» بينسخ الأمر، وبعدها بتلصقه في شات سند. لو عايز الأمر يتبعت لوحده محتاج الوصلة بالشات ترجع تتركّب من جديد.
+  </div>
+
+  <div class="room" id="room"></div>
+
+  <footer>
+    مكتب الشركة · نسخة تجريبية من تصميم عمر عبد الرحمن.
+  </footer>
+</div>
+<div class="toast" id="toast">الأمر اتنسخ — الصقه في شات سند</div>
+
+<script>
+const desks = [
+  {name:"قسم المحتوى", role:"فيديوهات القنوات اليومية والريلز، ومحتوى فروتوبيا.",
+   now:"الشغل اليومي: فيديو مستر ثعلب + ريل فروتوبيا، والمراجعة قبل النشر.",
+   cmd:"اعمل فيديو النهاردة للقناة وريل فروتوبيا، وراجعهم قبل النشر، وابعتلي اللينكات."},
+  {name:"قسم العملاء", role:"عروض العمل الحر، الردود على العملاء، والتسليم.",
+   now:"متابعة عروض مستقل وفريلانسر، والرد على أي عميل جديد.",
+   cmd:"شوف رسائل العملاء على مستقل وفريلانسر، وقولي فيه رد جديد ولا لأ، وابعت الرد المناسب."},
+  {name:"قسم الإعلانات", role:"إعلان منتج أو محل كل يوم، وصفحة المتجر.",
+   now:"إعلان منتج جديد + تجهيز صور العرض.",
+   cmd:"اعمل إعلان منتج جديد النهاردة وابعتهولي أراجعه قبل النشر."},
+  {name:"قسم الأصول والتصميم", role:"الصور والشعارات والهويات البصرية والبورتفوليو.",
+   now:"شغل البورتفوليو: هوية جديدة + تحديث أعمال المعرض.",
+   cmd:"اعمل قطعة تصميم جديدة على البورتفوليو، وراجعها مع موس قبل الرفع، وابعتلي اللينك."},
+  {name:"قسم الألعاب", role:"تطوير اللعبة والاختبارات والبناء.",
+   now:"استكمال مراحل اللعبة وتجربة البناء الجديد.",
+   cmd:"كمّل شغل اللعبة النهاردة وقولي إيه اللي خلص وإيه اللي ناقص."},
+  {name:"قسم التنسيق", role:"تجميع تقارير الأقسام ورفع القرارات ليك.",
+   now:"تقرير مجمّع كل يوم 9 بالليل بأهم قرار وأهم اقتراح.",
+   cmd:"ابعتهولي تقرير مختصر بكل اللي حصل النهاردة وأهم قرار محتاج رأيي فيه."}
+];
+
+const room = document.getElementById("room");
+room.innerHTML = desks.map(d => `
+  <article class="desk">
+    <h2>${d.name}</h2>
+    <div class="role">${d.role}</div>
+    <div class="now"><b>شغله دلوقتي</b>${d.now}</div>
+    <div class="cmd">
+      <code title="${d.cmd}">${d.cmd}</code>
+      <button class="btn" data-cmd="${d.cmd.replace(/"/g,"&quot;")}">ابعت أمر</button>
+    </div>
+  </article>`).join("");
+
+const toast = document.getElementById("toast");
+function showToast(msg){
+  toast.textContent = msg;
+  toast.classList.add("on");
+  clearTimeout(showToast.t);
+  showToast.t = setTimeout(() => toast.classList.remove("on"), 2200);
+}
+room.addEventListener("click", async e => {
+  const b = e.target.closest(".btn"); if(!b) return;
+  const text = b.dataset.cmd;
+  try{
+    await navigator.clipboard.writeText(text);
+    showToast("الأمر اتنسخ — الصقه في شات سند");
+  }catch(err){
+    showToast("انسخ الأمر من الصندوق اللي جنبه");
+  }
+});
+</script>
+</body>
+</html>
